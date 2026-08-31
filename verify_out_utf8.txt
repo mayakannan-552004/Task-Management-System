@@ -1,0 +1,14 @@
+﻿Before processing:
+ID: 7 | Title: dekrmk | Status: pending | Deadline: 2026-02-19
+ID: 8 | Title: Test Overdue Task 1771517922 | Status: pending | Deadline: 2026-02-18
+
+Processing tasks...
+
+After processing:
+ID: 7 | Title: dekrmk | Status: pending | Deadline: 2026-02-19
+ID: 8 | Title: Test Overdue Task 1771517922 | Status: overdue | Deadline: 2026-02-18
+
+Notifications created:
+User ID: 3 | Msg: Warning: Task "dekrmk" is due TODAY! | Type: task_warning
+User ID: 2 | Msg: Task Overdue: "Test Overdue Task 1771517922" (Deadline: Unknown) | Type: task_overdue
+User ID: 1 | Msg: Employee maya failed to complete task: "Test Overdue Task 1771517922" | Type: admin_alert

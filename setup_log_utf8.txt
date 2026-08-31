@@ -1,0 +1,6 @@
+﻿Starting database updates...
+[SUCCESS] tasks table status enum updated.
+[SUCCESS] task_comments table verified.
+[SUCCESS] task_files table verified.
+[SUCCESS] notifications table verified.
+Updates finished.
